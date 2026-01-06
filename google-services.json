@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1953302232",
+    "project_id": "spirittracker-a08b4",
+    "storage_bucket": "spirittracker-a08b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1953302232:android:e24f6a4437ee51c339f9ad",
+        "android_client_info": {
+          "package_name": "com.example.spirittracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvYGfy62-l7x-vtI0_dOOyxrllRsDnUGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
