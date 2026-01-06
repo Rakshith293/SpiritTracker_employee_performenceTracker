@@ -190,7 +190,7 @@ fun WelcomeScreen(
             // Sign Up Link
             Row {
                 Text(
-                    text = "Don't have an account? ",
+                    text = "Don't have an account ",
                     color = subtitleColor,
                     fontSize = 14.sp
                 )
